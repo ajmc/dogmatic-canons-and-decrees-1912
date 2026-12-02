@@ -1,5 +1,7 @@
 # The Vatican Council, the Syllabus, the Immaculate Conception and the Tridentine Profession of Faith, from *Dogmatic Canons and Decrees* (1912): a corrected text from two scans
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24762101.svg)](https://doi.org/10.5281/zenodo.24762101)
+
 The dogmatic decrees of the First Vatican Council (1870), the Constitution on the Catholic Faith (*Dei Filius*) and the First Constitution on the Church of Christ (*Pastor Aeternus*), in Cardinal Manning's translation. With them, the Syllabus of Errors of Pius IX (1864) in the translation authorized by Cardinal McCabe, Archbishop of Dublin; the definition of the Immaculate Conception (1854); and the Profession of the Tridentine Faith (1564). All are from *Dogmatic Canons and Decrees*, a collection of "authorized translations" published in New York in 1912.
 
 The book's first part, the dogmatic decrees of the Council of Trent, is in Waterworth's translation; for those, see the companion repository `council-of-trent-waterworth`, which gives the whole Council.
@@ -61,7 +63,7 @@ Spelling, capitals and punctuation are the book's.
 
 ## How to cite
 
-Use "Cite this repository" on GitHub, or the DOI on the release's Zenodo page. Please cite the original book as
+Use "Cite this repository" on GitHub, or the DOI [10.5281/zenodo.24762101](https://doi.org/10.5281/zenodo.24762101), which always leads to the latest version (this first release, v0.1, is [10.5281/zenodo.24762102](https://doi.org/10.5281/zenodo.24762102)). Please cite the original book as
 well, as given under Source.
 
 ## Corrections
